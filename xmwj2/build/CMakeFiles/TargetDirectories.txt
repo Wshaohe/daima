@@ -1,0 +1,12 @@
+D:/vscode/xmwj2/build/CMakeFiles/main.dir
+D:/vscode/xmwj2/build/CMakeFiles/package.dir
+D:/vscode/xmwj2/build/CMakeFiles/package_source.dir
+D:/vscode/xmwj2/build/CMakeFiles/test.dir
+D:/vscode/xmwj2/build/CMakeFiles/edit_cache.dir
+D:/vscode/xmwj2/build/CMakeFiles/rebuild_cache.dir
+D:/vscode/xmwj2/build/SnakeGame/CMakeFiles/SnakeGame.dir
+D:/vscode/xmwj2/build/SnakeGame/CMakeFiles/package.dir
+D:/vscode/xmwj2/build/SnakeGame/CMakeFiles/package_source.dir
+D:/vscode/xmwj2/build/SnakeGame/CMakeFiles/test.dir
+D:/vscode/xmwj2/build/SnakeGame/CMakeFiles/edit_cache.dir
+D:/vscode/xmwj2/build/SnakeGame/CMakeFiles/rebuild_cache.dir

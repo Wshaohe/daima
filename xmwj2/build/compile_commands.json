@@ -1,0 +1,50 @@
+[
+{
+  "directory": "D:/vscode/xmwj2/build",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\main.dir\\src\\main.cpp.obj -c D:\\vscode\\xmwj2\\s043DoubleBuffering-main\\src\\main.cpp",
+  "file": "D:/vscode/xmwj2/s043DoubleBuffering-main/src/main.cpp",
+  "output": "CMakeFiles/main.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/vscode/xmwj2/build/SnakeGame",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\SnakeGame.dir\\main.cpp.obj -c D:\\vscode\\xmwj2\\s043DoubleBuffering-main\\SnakeGame\\main.cpp",
+  "file": "D:/vscode/xmwj2/s043DoubleBuffering-main/SnakeGame/main.cpp",
+  "output": "SnakeGame/CMakeFiles/SnakeGame.dir/main.cpp.obj"
+},
+{
+  "directory": "D:/vscode/xmwj2/build/SnakeGame",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\SnakeGame.dir\\Game.cpp.obj -c D:\\vscode\\xmwj2\\s043DoubleBuffering-main\\SnakeGame\\Game.cpp",
+  "file": "D:/vscode/xmwj2/s043DoubleBuffering-main/SnakeGame/Game.cpp",
+  "output": "SnakeGame/CMakeFiles/SnakeGame.dir/Game.cpp.obj"
+},
+{
+  "directory": "D:/vscode/xmwj2/build/SnakeGame",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\SnakeGame.dir\\Snake.cpp.obj -c D:\\vscode\\xmwj2\\s043DoubleBuffering-main\\SnakeGame\\Snake.cpp",
+  "file": "D:/vscode/xmwj2/s043DoubleBuffering-main/SnakeGame/Snake.cpp",
+  "output": "SnakeGame/CMakeFiles/SnakeGame.dir/Snake.cpp.obj"
+},
+{
+  "directory": "D:/vscode/xmwj2/build/SnakeGame",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\SnakeGame.dir\\Food.cpp.obj -c D:\\vscode\\xmwj2\\s043DoubleBuffering-main\\SnakeGame\\Food.cpp",
+  "file": "D:/vscode/xmwj2/s043DoubleBuffering-main/SnakeGame/Food.cpp",
+  "output": "SnakeGame/CMakeFiles/SnakeGame.dir/Food.cpp.obj"
+},
+{
+  "directory": "D:/vscode/xmwj2/build/SnakeGame",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\SnakeGame.dir\\Renderer.cpp.obj -c D:\\vscode\\xmwj2\\s043DoubleBuffering-main\\SnakeGame\\Renderer.cpp",
+  "file": "D:/vscode/xmwj2/s043DoubleBuffering-main/SnakeGame/Renderer.cpp",
+  "output": "SnakeGame/CMakeFiles/SnakeGame.dir/Renderer.cpp.obj"
+},
+{
+  "directory": "D:/vscode/xmwj2/build/SnakeGame",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\SnakeGame.dir\\Input.cpp.obj -c D:\\vscode\\xmwj2\\s043DoubleBuffering-main\\SnakeGame\\Input.cpp",
+  "file": "D:/vscode/xmwj2/s043DoubleBuffering-main/SnakeGame/Input.cpp",
+  "output": "SnakeGame/CMakeFiles/SnakeGame.dir/Input.cpp.obj"
+},
+{
+  "directory": "D:/vscode/xmwj2/build/SnakeGame",
+  "command": "D:\\MinGW\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\SnakeGame.dir\\SaveSystem.cpp.obj -c D:\\vscode\\xmwj2\\s043DoubleBuffering-main\\SnakeGame\\SaveSystem.cpp",
+  "file": "D:/vscode/xmwj2/s043DoubleBuffering-main/SnakeGame/SaveSystem.cpp",
+  "output": "SnakeGame/CMakeFiles/SnakeGame.dir/SaveSystem.cpp.obj"
+}
+]
